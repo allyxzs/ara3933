@@ -1,0 +1,10 @@
+name: ara3933
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Investing Diary — financial diary of investing for beginners with timeline, milestones and monthly retrospective (ARA 3933, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3933:
+    main: src/main.cr
